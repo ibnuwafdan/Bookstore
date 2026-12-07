@@ -53,20 +53,6 @@ Proyek ini dibuat sebagai bagian dari tugas perkuliahan dengan tujuan menerapkan
    ```
 8. Website siap dijalankan.
 
-## Akun Default (Jika Ada)
 
-* **Admin**
 
-  * Username: admin@example.com
-  * Password: password
 
-## Screenshot Tampilan Website
-
-Berikut adalah beberapa tampilan dari website:
-
-* Halaman Login
-* Halaman Dashboard
-* Halaman Daftar Buku
-* Halaman Keranjang dan Transaksi
-
-(Screenshot diletakkan pada folder `screenshot/` di dalam repository)
